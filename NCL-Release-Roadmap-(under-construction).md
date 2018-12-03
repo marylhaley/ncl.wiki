@@ -1,4 +1,27 @@
-| **NCL versions**   | Jul-Sep 2018 | Oct-Dec 2018 | Jan-Mar 2019 | Apr-Jun 2019 | Jul-Sep 2019 | Oct-Dec 2019 | Jan-Mar 2020 | Apr-Jun 2020 | Jul-Sep 2020 |
+# NCL Release Roadmap
+
+The table below shows the high-level items for the next few releases of NCL.
+
+Future enhancements to NCL are focused on those that directly affect associated Python packages and on improving the code for more successful open development. Critical bug fix releases will be deployed as necessary.
+
+<table>
+<tr>
+<th colspan=2>Table legend
+<tr>
+<td><b>CM</b>
+<td>Completed Milestone
+<tr>
+<td><b>SM</b>
+<td>Scheduled Milestone
+<tr>
+<td>IP
+<td>In Progress
+<tr>
+<td>SP
+<td>Scheduled Progress
+</table>
+
+| NCL Versions | Jul-Sep 2018 | Oct-Dec 2018 | Jan-Mar 2019 | Apr-Jun 2019 | Jul-Sep 2019 | Oct-Dec 2019 | Jan-Mar 2020 | Apr-Jun 2020 | Jul-Sep 2020 |
 | :----  | :---:    | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | **Version 6.5.0** | **CM** |  |  |  |  |  |  |  | |
 | Subprocess module |  |  |  |  |  |  |  |  | |
