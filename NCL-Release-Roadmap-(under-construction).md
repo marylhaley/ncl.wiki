@@ -5,11 +5,11 @@ The table below shows the high-level items for the next few releases of NCL.
 Future enhancements to NCL are focused on those that directly affect associated Python packages and on improving the code for more successful open development. Critical bug fix releases will be deployed as necessary.
 
 <table>
+<tr bgcolor="red">
+    <th bgcolor="red" colspan=2>Table legend
 <tr>
-<th colspan=2>Table legend
-<tr>
-<td><b>CM</b>
-<td>Completed Milestone
+    <td bgcolor=red><b>CM</b>
+    <td>Completed Milestone
 <tr>
 <td><b>SM</b>
 <td>Scheduled Milestone
@@ -27,7 +27,7 @@ Future enhancements to NCL are focused on those that directly affect associated 
 | Subprocess module |  |  |  |  |  |  |  |  | |
 | Several new computational routines |  |  |  |  |  |  |  |  | |
 | Graphical enhancements |  |  |  |  |  |  |  |  | |
-| **Version 6.6.0** |  |  | **SM** |  |  |  |  |  | |
+| **<u>Version 6.6.0</u>** |  |  | **SM** |  |  |  |  |  | |
 | New WRF-NCL functions | IP | IP | IP  |  |  |  |  |  | |
 | WRF-NCL performance enhancements | IP | IP | IP |  |  |  |  |  | |
 | WRF-NCL bug fixes | IP | IP | IP |  |  |  |  |  | |
